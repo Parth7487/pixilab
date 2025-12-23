@@ -1,11 +1,10 @@
-
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, Sparkles } from 'lucide-react';
 
 const HERO_IMAGES = [
-  "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1600", // Corporate/Office
-  "https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&q=80&w=1600", // Design Tools
-  "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&q=80&w=1600"  // Branding
+  "https://cdn.builder.io/api/v1/image/assets%2F858c5f788bec429bb295f35de770848e%2F7bc9859a06914cd3bb213e0c4b1633e8?format=webp&width=800", // Print Press
+  "https://cdn.builder.io/api/v1/image/assets%2F858c5f788bec429bb295f35de770848e%2F7c7bdafa6fee4ded859f6f35e350fc3e?format=webp&width=800", // Print Rolls
+  "https://cdn.builder.io/api/v1/image/assets%2F858c5f788bec429bb295f35de770848e%2F1983ab11ea4a4df98f9bd48416a9fdb4?format=webp&width=800"  // Color Selection
 ];
 
 interface HeroProps {

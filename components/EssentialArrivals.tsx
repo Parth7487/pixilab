@@ -1,4 +1,3 @@
-
 import React, { useRef } from 'react';
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 
@@ -8,35 +7,35 @@ const ESSENTIALS = [
     name: 'Rectangle Flags',
     oldPrice: 20.00,
     price: 12.00,
-    image: 'https://images.unsplash.com/photo-1562654501-a0ccc0af3fb1?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/3459967/pexels-photo-3459967.jpeg'
   },
   {
     id: 2,
     name: 'Custom Canopy Tents 10 x 10',
     oldPrice: 441.67,
     price: 265.00,
-    image: 'https://images.unsplash.com/photo-1565538950580-60b63e8a55cc?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/8574376/pexels-photo-8574376.jpeg'
   },
   {
     id: 3,
     name: 'Car Flags',
     oldPrice: 11.65,
     price: 6.99,
-    image: 'https://images.unsplash.com/photo-1556740714-a8395b3bf3ea?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/8635701/pexels-photo-8635701.jpeg'
   },
   {
     id: 4,
     name: 'Roll Up Banner Stands',
     oldPrice: 97.53,
     price: 58.52,
-    image: 'https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/33952994/pexels-photo-33952994.jpeg'
   },
   {
     id: 5,
     name: '8ft x 8ft Step and Repeat Banners',
     oldPrice: 231.67,
     price: 139.00,
-    image: 'https://images.unsplash.com/photo-1550684376-efcbd6e3f031?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/19858831/pexels-photo-19858831.jpeg'
   }
 ];
 
@@ -46,35 +45,35 @@ const ARRIVALS = [
     name: 'Portable LED Digital Display Signage with Floor Stand',
     oldPrice: 1915.00,
     price: 1149.00,
-    image: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/2919579/pexels-photo-2919579.jpeg'
   },
   {
     id: 7,
     name: 'Portable LED Digital Display Signage with Wheels',
     oldPrice: 3165.00,
     price: 1899.00,
-    image: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/8837787/pexels-photo-8837787.jpeg'
   },
   {
     id: 8,
     name: 'Portable LED Wall Mount Digital Display Signage',
     oldPrice: 1581.67,
     price: 949.00,
-    image: 'https://images.unsplash.com/photo-1552975084-6e027cd345c2?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/12566558/pexels-photo-12566558.jpeg'
   },
   {
     id: 9,
     name: 'Horizontal A Frame with Banner',
     oldPrice: 324.20,
     price: 194.52,
-    image: 'https://images.unsplash.com/photo-1587578016785-bea48a73d326?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/16927373/pexels-photo-16927373.jpeg'
   },
   {
     id: 10,
     name: 'SEG Backlit Promotional Pop-Up Counter',
     oldPrice: 841.65,
     price: 504.99,
-    image: 'https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/1670043/pexels-photo-1670043.jpeg'
   }
 ];
 

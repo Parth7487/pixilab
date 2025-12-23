@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import { ShoppingCart, Menu, X, Search, User, ChevronDown, ArrowRight, Plus, Minus } from 'lucide-react';
 import Logo from './Logo';
@@ -49,16 +48,16 @@ const Navbar: React.FC<NavbarProps> = ({ cartCount, onNavigate }) => {
           <div className="flex justify-between items-center h-14 md:h-16 lg:h-20">
             
             {/* Brand Logo - Fully Responsive Container */}
-            <div 
-              className="flex-shrink-0 cursor-pointer relative z-[101] w-[110px] sm:w-[130px] md:w-[160px] h-full flex items-center" 
+            <div
+              className="flex-shrink-0 cursor-pointer relative z-[101] w-[220px] sm:w-[260px] md:w-[320px] h-full flex items-center"
               onClick={() => handleNavClick('home')}
             >
               <div className="absolute left-0 transition-transform duration-500 origin-left hover:scale-105">
-                 <Logo 
-                    showTagline={true} 
+                 <Logo
+                    showTagline={true}
                     taglineSize="sm"
                     variant="light"
-                    className="scale-[0.35] sm:scale-[0.45] md:scale-[0.55] origin-left" 
+                    className="scale-[0.70] sm:scale-[0.90] md:scale-[1.10] origin-left"
                   />
               </div>
             </div>

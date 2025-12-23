@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { ArrowRight, Box } from 'lucide-react';
 
@@ -42,9 +41,9 @@ const TradeShowMatrix: React.FC = () => {
 
           {/* Cell 2: Hero Image */}
           <div className="relative min-h-[400px] xl:min-h-auto overflow-hidden group border-b xl:border-b-0 bg-black">
-            <img 
-              src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80&w=1600" 
-              alt="Trade Show Meeting" 
+            <img
+              src="https://images.pexels.com/photos/860227/pexels-photo-860227.jpeg"
+              alt="Trade Show Exhibition"
               className="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
@@ -59,8 +58,8 @@ const TradeShowMatrix: React.FC = () => {
              <div className="absolute top-8 left-8 bg-black text-white px-3 py-1.5 text-[9px] font-black uppercase tracking-widest z-10 shadow-lg">
                10x10 Kit
              </div>
-             <img 
-               src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1200"
+             <img
+               src="https://images.pexels.com/photos/7290618/pexels-photo-7290618.jpeg"
                className="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-20 group-hover:opacity-40 transition-all duration-700 scale-100 group-hover:scale-110"
                alt="Pop Up Display"
              />

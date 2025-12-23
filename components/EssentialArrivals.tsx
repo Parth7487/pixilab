@@ -158,6 +158,14 @@ const EssentialArrivals: React.FC = () => {
   return (
     <section className="py-24 bg-white border-b border-black/5">
       <div className="max-w-[2200px] mx-auto">
+        {/* Added Section Header */}
+        <div className="px-6 lg:px-12 xl:px-20 mb-12">
+            <h4 className="text-[11px] font-bold uppercase tracking-[0.4em] text-black/40 mb-4">Current Stock</h4>
+            <h2 className="text-5xl md:text-6xl font-black tracking-tighter text-black">
+              Market <span className="text-magenta-500">Selections.</span>
+            </h2>
+        </div>
+
         <ProductRow title="Business Essentials" items={ESSENTIALS} />
         <ProductRow title="New Arrivals" items={ARRIVALS} />
       </div>

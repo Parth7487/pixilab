@@ -53,11 +53,11 @@ const Navbar: React.FC<NavbarProps> = ({ cartCount, onNavigate }) => {
               onClick={() => handleNavClick('home')}
             >
               <div className="absolute left-0 transition-transform duration-500 origin-left hover:scale-105">
-                 <Logo 
-                    showTagline={true} 
+                 <Logo
+                    showTagline={true}
                     taglineSize="sm"
                     variant="light"
-                    className="scale-[0.35] sm:scale-[0.45] md:scale-[0.55] origin-left" 
+                    className="scale-[0.70] sm:scale-[0.90] md:scale-[1.10] origin-left"
                   />
               </div>
             </div>

@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { ShoppingCart, Menu, X, Search, User, ChevronDown, ArrowRight, Plus, Minus } from 'lucide-react';
-import ImageLogo from './ImageLogo';
+import Logo from './Logo';
 import { NAV_STRUCTURE } from '../constants';
 
 interface NavbarProps {
@@ -53,11 +53,12 @@ const Navbar: React.FC<NavbarProps> = ({ cartCount, onNavigate }) => {
               className="flex-shrink-0 cursor-pointer relative z-[101] w-[110px] sm:w-[130px] md:w-[160px] h-full flex items-center" 
               onClick={() => handleNavClick('home')}
             >
-              <div className="transition-transform duration-500 origin-left hover:scale-105">
-                 <ImageLogo 
-                    showTagline={false}
+              <div className="absolute left-0 transition-transform duration-500 origin-left hover:scale-105">
+                 <Logo 
+                    showTagline={true} 
+                    taglineSize="sm"
                     variant="light"
-                    className="scale-90 md:scale-100"
+                    className="scale-[0.35] sm:scale-[0.45] md:scale-[0.55] origin-left" 
                   />
               </div>
             </div>

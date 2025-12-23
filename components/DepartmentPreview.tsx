@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 
@@ -6,27 +5,27 @@ const DEPARTMENTS = [
   {
     title: 'Branding',
     desc: 'Industrial-grade branding systems engineered for high impact.',
-    image: 'https://images.unsplash.com/photo-1549923746-c502d488b3ea?auto=format&fit=crop&q=80&w=800'
+    image: 'https://images.pexels.com/photos/10897656/pexels-photo-10897656.jpeg'
   },
   {
     title: 'Print Media',
     desc: 'High-fidelity print solutions for physical presence.',
-    image: 'https://images.unsplash.com/photo-1586035133496-d71d37449e75?auto=format&fit=crop&q=80&w=800'
+    image: 'https://images.pexels.com/photos/11208307/pexels-photo-11208307.jpeg'
   },
   {
     title: 'Web Design',
     desc: 'Immersive digital experiences and ecommerce.',
-    image: 'https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&q=80&w=800'
+    image: 'https://images.pexels.com/photos/16027819/pexels-photo-16027819.jpeg'
   },
   {
     title: 'Marketing',
     desc: 'Data-driven growth strategies and analytics.',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800'
+    image: 'https://images.pexels.com/photos/7567550/pexels-photo-7567550.jpeg'
   },
   {
     title: 'Signage',
     desc: 'Large format displays and architectural graphics.',
-    image: 'https://images.unsplash.com/photo-1552083855-451978832a85?auto=format&fit=crop&q=80&w=800'
+    image: 'https://images.pexels.com/photos/2591761/pexels-photo-2591761.jpeg'
   }
 ];
 

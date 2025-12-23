@@ -1,4 +1,3 @@
-
 import React, { useRef } from 'react';
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 
@@ -8,35 +7,35 @@ const ESSENTIALS = [
     name: 'Rectangle Flags',
     oldPrice: 20.00,
     price: 12.00,
-    image: 'https://images.unsplash.com/photo-1562654501-a0ccc0af3fb1?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/3459967/pexels-photo-3459967.jpeg'
   },
   {
     id: 2,
     name: 'Custom Canopy Tents 10 x 10',
     oldPrice: 441.67,
     price: 265.00,
-    image: 'https://images.unsplash.com/photo-1565538950580-60b63e8a55cc?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/8574376/pexels-photo-8574376.jpeg'
   },
   {
     id: 3,
     name: 'Car Flags',
     oldPrice: 11.65,
     price: 6.99,
-    image: 'https://images.unsplash.com/photo-1556740714-a8395b3bf3ea?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/8635701/pexels-photo-8635701.jpeg'
   },
   {
     id: 4,
     name: 'Roll Up Banner Stands',
     oldPrice: 97.53,
     price: 58.52,
-    image: 'https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/33952994/pexels-photo-33952994.jpeg'
   },
   {
     id: 5,
     name: '8ft x 8ft Step and Repeat Banners',
     oldPrice: 231.67,
     price: 139.00,
-    image: 'https://images.unsplash.com/photo-1550684376-efcbd6e3f031?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/19858831/pexels-photo-19858831.jpeg'
   }
 ];
 

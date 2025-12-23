@@ -15,7 +15,7 @@ const DEPARTMENTS = [
   {
     title: 'Web Design',
     desc: 'Immersive digital experiences and ecommerce.',
-    image: 'https://images.pexels.com/photos/16027819/pexels-photo-16027819.jpeg'
+    image: 'https://images.pexels.com/photos/32342295/pexels-photo-32342295.jpeg'
   },
   {
     title: 'Marketing',

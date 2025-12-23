@@ -1,4 +1,3 @@
-
 import React, { useState, useRef } from 'react';
 import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 
@@ -9,7 +8,7 @@ const ASSETS = [
     category: 'BANNERS',
     price: '6.99',
     size: "3' X 2'",
-    image: 'https://images.unsplash.com/photo-1586035133496-d71d37449e75?auto=format&fit=crop&q=80&w=800',
+    image: 'https://images.pexels.com/photos/9956093/pexels-photo-9956093.jpeg',
     type: 'Banners'
   },
   {
@@ -18,7 +17,7 @@ const ASSETS = [
     category: 'BANNERS',
     price: '12.99',
     size: "4' X 3'",
-    image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=800',
+    image: 'https://images.pexels.com/photos/16342007/pexels-photo-16342007.jpeg',
     type: 'Banners'
   },
   {
@@ -27,7 +26,7 @@ const ASSETS = [
     category: 'BANNERS',
     price: '24.50',
     size: "2' X 4'",
-    image: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800',
+    image: 'https://images.pexels.com/photos/28772046/pexels-photo-28772046.jpeg',
     type: 'Displays'
   },
   {
@@ -36,7 +35,7 @@ const ASSETS = [
     category: 'BANNERS',
     price: '9.99',
     size: "3' X 5'",
-    image: 'https://images.unsplash.com/photo-1562654501-a0ccc0af3fb1?auto=format&fit=crop&q=80&w=800',
+    image: 'https://images.pexels.com/photos/24706539/pexels-photo-24706539.jpeg',
     type: 'Banners'
   },
   {
@@ -45,7 +44,7 @@ const ASSETS = [
     category: 'DISPLAYS',
     price: '149.00',
     size: "8' X 8'",
-    image: 'https://images.unsplash.com/photo-1550684376-efcbd6e3f031?auto=format&fit=crop&q=80&w=800',
+    image: 'https://images.pexels.com/photos/9432768/pexels-photo-9432768.jpeg',
     type: 'Displays'
   },
   {
@@ -54,7 +53,7 @@ const ASSETS = [
     category: 'DISPLAYS',
     price: '89.50',
     size: "33' X 80'",
-    image: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&q=80&w=800',
+    image: 'https://images.pexels.com/photos/4646795/pexels-photo-4646795.jpeg',
     type: 'Displays'
   },
   {
@@ -63,7 +62,7 @@ const ASSETS = [
     category: 'STICKERS',
     price: '0.45',
     size: "3' X 3'",
-    image: 'https://images.unsplash.com/photo-1616406432452-92134329a71d?auto=format&fit=crop&q=80&w=800',
+    image: 'https://images.pexels.com/photos/5716062/pexels-photo-5716062.jpeg',
     type: 'Stickers'
   },
   {
@@ -72,7 +71,7 @@ const ASSETS = [
     category: 'STICKERS',
     price: '14.99',
     size: "VARIES",
-    image: 'https://images.unsplash.com/photo-1606166325683-e6deb697d301?auto=format&fit=crop&q=80&w=800',
+    image: 'https://images.pexels.com/photos/13298837/pexels-photo-13298837.jpeg',
     type: 'Stickers'
   }
 ];

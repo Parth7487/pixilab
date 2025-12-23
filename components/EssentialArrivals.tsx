@@ -45,35 +45,35 @@ const ARRIVALS = [
     name: 'Portable LED Digital Display Signage with Floor Stand',
     oldPrice: 1915.00,
     price: 1149.00,
-    image: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/2919579/pexels-photo-2919579.jpeg'
   },
   {
     id: 7,
     name: 'Portable LED Digital Display Signage with Wheels',
     oldPrice: 3165.00,
     price: 1899.00,
-    image: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/8837787/pexels-photo-8837787.jpeg'
   },
   {
     id: 8,
     name: 'Portable LED Wall Mount Digital Display Signage',
     oldPrice: 1581.67,
     price: 949.00,
-    image: 'https://images.unsplash.com/photo-1552975084-6e027cd345c2?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/12566558/pexels-photo-12566558.jpeg'
   },
   {
     id: 9,
     name: 'Horizontal A Frame with Banner',
     oldPrice: 324.20,
     price: 194.52,
-    image: 'https://images.unsplash.com/photo-1587578016785-bea48a73d326?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/16927373/pexels-photo-16927373.jpeg'
   },
   {
     id: 10,
     name: 'SEG Backlit Promotional Pop-Up Counter',
     oldPrice: 841.65,
     price: 504.99,
-    image: 'https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&q=80&w=600'
+    image: 'https://images.pexels.com/photos/1670043/pexels-photo-1670043.jpeg'
   }
 ];
 

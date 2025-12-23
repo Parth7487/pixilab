@@ -58,8 +58,8 @@ const TradeShowMatrix: React.FC = () => {
              <div className="absolute top-8 left-8 bg-black text-white px-3 py-1.5 text-[9px] font-black uppercase tracking-widest z-10 shadow-lg">
                10x10 Kit
              </div>
-             <img 
-               src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1200"
+             <img
+               src="https://images.pexels.com/photos/7290618/pexels-photo-7290618.jpeg"
                className="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-20 group-hover:opacity-40 transition-all duration-700 scale-100 group-hover:scale-110"
                alt="Pop Up Display"
              />

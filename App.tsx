@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -220,7 +219,7 @@ const App: React.FC = () => {
 
                  {/* 6. Website Logo (Replaced Customer Reviews) */}
                 <div>
-                     <Logo variant="light" className="scale-[0.6] origin-left" showTagline={true} />
+                     <Logo variant="light" className="scale-[1.2] origin-left" showTagline={true} />
                      <div className="mt-8">
                        <p className="text-[10px] text-zinc-500 font-medium leading-relaxed max-w-[200px]">
                          Your trusted partner for industrial-grade design and print marketing solutions.

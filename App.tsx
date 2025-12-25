@@ -32,6 +32,18 @@ const App: React.FC = () => {
     }
   };
 
+  const handleProductDetailAdd = (product: Product, quantity: number, customData?: { text: string; color: string; finish: string }) => {
+    const cartItem: CartItem = {
+      ...product,
+      quantity,
+      customText: customData?.text,
+      customColor: customData?.color
+    };
+    setCart(prev => [...prev, cartItem]);
+    // Show success notification (you can add a toast here)
+    alert(`${product.name} x${quantity} added to cart!`);
+  };
+
   return (
     <div className="min-h-screen bg-white overflow-x-hidden text-black selection:bg-cyan-500/40">
       <Navbar 

@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Mail, Phone, MapPin, Globe } from 'lucide-react';
 
@@ -11,9 +10,6 @@ const BrandHeritage: React.FC = () => {
           <div className="inline-block border-y-2 border-black/10 py-4 px-12 mb-6">
             <span className="text-sm font-black uppercase tracking-[0.6em] opacity-40">Texas Premiere Studio</span>
           </div>
-          <h2 className="text-7xl md:text-9xl xl:text-[12rem] font-black tracking-tighter leading-[0.75] uppercase italic">
-            AYAAN <br/><span className="text-zinc-200">LAKHANI</span>
-          </h2>
         </div>
 
         {/* Contact Intelligence Grid */}

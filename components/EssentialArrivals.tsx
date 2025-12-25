@@ -158,12 +158,11 @@ const EssentialArrivals: React.FC = () => {
     <section className="py-24 bg-white border-b border-black/5">
       <div className="max-w-[2200px] mx-auto">
         {/* Horizontal Scrolling Text */}
-        <div className="mb-16 overflow-hidden bg-gradient-to-r from-white via-white to-white">
+        <div className="mb-16 overflow-hidden py-6 bg-white">
           <div className="flex animate-scroll whitespace-nowrap">
-            {[...Array(3)].map((_, idx) => (
-              <span key={idx} className="text-sm md:text-base font-black uppercase tracking-[0.2em] text-black/10 px-8 flex items-center gap-8">
-                <span>Premium Quality • Fast Delivery • Custom Solutions</span>
-                <span className="text-black/20">•</span>
+            {[...Array(4)].map((_, idx) => (
+              <span key={idx} className="text-xs md:text-sm font-bold uppercase tracking-[0.25em] text-black/15 px-6 flex items-center gap-6 inline-block">
+                Premium Quality • Fast Delivery • Custom Solutions • Expert Support
               </span>
             ))}
           </div>

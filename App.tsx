@@ -9,6 +9,7 @@ import IndustrialSolutions from './components/IndustrialSolutions';
 import SignatureAssets from './components/SignatureAssets';
 import EssentialArrivals from './components/EssentialArrivals';
 import TradeShowMatrix from './components/TradeShowMatrix';
+import ProductDetail from './components/ProductDetail';
 import Logo from './components/Logo';
 import { Product, CartItem } from './types';
 import { Sparkle, MousePointer2, Globe, Star, Facebook, Twitter, Youtube, Instagram, Linkedin, CreditCard, ShieldCheck, Phone, Mail, MapPin } from 'lucide-react';

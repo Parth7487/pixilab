@@ -17,7 +17,8 @@ import { Sparkle, MousePointer2, Globe, Star, Facebook, Twitter, Youtube, Instag
 const App: React.FC = () => {
   const [cart, setCart] = useState<CartItem[]>([]);
   const [isCustomizing, setIsCustomizing] = useState<Product | null>(null);
-  const [currentView, setCurrentView] = useState<'home' | 'catalog'>('home');
+  const [currentView, setCurrentView] = useState<'home' | 'catalog' | 'product'>('home');
+  const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
 
   // Scroll to top when view changes
   useEffect(() => {

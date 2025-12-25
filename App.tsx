@@ -52,7 +52,13 @@ const App: React.FC = () => {
       />
       
       <main>
-        {currentView === 'home' ? (
+        {currentView === 'product' && selectedProduct ? (
+          <ProductDetail
+            product={selectedProduct}
+            onBack={() => setCurrentView('catalog')}
+            onAddToCart={handleProductDetailAdd}
+          />
+        ) : currentView === 'home' ? (
           <>
             {/* Section 1: Hero */}
             <Hero onNavigate={() => setCurrentView('catalog')} />

@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { Search, Grid, List, Star, ChevronDown, Filter, X } from 'lucide-react';
 
@@ -18,7 +17,11 @@ const PRODUCTS = [
   { id: 12, name: 'Neon LED Signs', category: 'Signs', price: 180.00, rating: 5, size: "Custom", image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&q=80&w=600' },
 ];
 
-const CategoryGrid: React.FC = () => {
+interface CategoryGridProps {
+  onSelectProduct?: (product: any) => void;
+}
+
+const CategoryGrid: React.FC<CategoryGridProps> = ({ onSelectProduct }) => {
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [selectedCategory, setSelectedCategory] = useState<string>('All Categories');
   const [priceRange, setPriceRange] = useState<string>('All Prices');

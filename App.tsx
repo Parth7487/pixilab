@@ -9,6 +9,7 @@ import IndustrialSolutions from './components/IndustrialSolutions';
 import SignatureAssets from './components/SignatureAssets';
 import EssentialArrivals from './components/EssentialArrivals';
 import TradeShowMatrix from './components/TradeShowMatrix';
+import ProductDetail from './components/ProductDetail';
 import Logo from './components/Logo';
 import { Product, CartItem } from './types';
 import { Sparkle, MousePointer2, Globe, Star, Facebook, Twitter, Youtube, Instagram, Linkedin, CreditCard, ShieldCheck, Phone, Mail, MapPin } from 'lucide-react';
@@ -16,7 +17,8 @@ import { Sparkle, MousePointer2, Globe, Star, Facebook, Twitter, Youtube, Instag
 const App: React.FC = () => {
   const [cart, setCart] = useState<CartItem[]>([]);
   const [isCustomizing, setIsCustomizing] = useState<Product | null>(null);
-  const [currentView, setCurrentView] = useState<'home' | 'catalog'>('home');
+  const [currentView, setCurrentView] = useState<'home' | 'catalog' | 'product'>('home');
+  const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
 
   // Scroll to top when view changes
   useEffect(() => {
@@ -30,6 +32,18 @@ const App: React.FC = () => {
     }
   };
 
+  const handleProductDetailAdd = (product: Product, quantity: number, customData?: { text: string; color: string; finish: string }) => {
+    const cartItem: CartItem = {
+      ...product,
+      quantity,
+      customText: customData?.text,
+      customColor: customData?.color
+    };
+    setCart(prev => [...prev, cartItem]);
+    // Show success notification (you can add a toast here)
+    alert(`${product.name} x${quantity} added to cart!`);
+  };
+
   return (
     <div className="min-h-screen bg-white overflow-x-hidden text-black selection:bg-cyan-500/40">
       <Navbar 
@@ -38,7 +52,13 @@ const App: React.FC = () => {
       />
       
       <main>
-        {currentView === 'home' ? (
+        {currentView === 'product' && selectedProduct ? (
+          <ProductDetail
+            product={selectedProduct}
+            onBack={() => setCurrentView('catalog')}
+            onAddToCart={handleProductDetailAdd}
+          />
+        ) : currentView === 'home' ? (
           <>
             {/* Section 1: Hero */}
             <Hero onNavigate={() => setCurrentView('catalog')} />
@@ -112,7 +132,18 @@ const App: React.FC = () => {
           /* CATALOG PAGE VIEW */
           <div className="pt-20 min-h-screen bg-zinc-50">
              <div className="max-w-[2560px] mx-auto">
-                <CategoryGrid />
+                <CategoryGrid onSelectProduct={(product) => {
+                  setSelectedProduct({
+                    id: product.id.toString(),
+                    name: product.name,
+                    category: product.category,
+                    price: product.price,
+                    image: product.image,
+                    description: `Premium ${product.name} perfect for all your display needs. High quality, fast delivery, and full customization options available.`,
+                    isCustomizable: true
+                  });
+                  setCurrentView('product');
+                }} />
              </div>
              <BrandHeritage />
           </div>

@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { Search, Grid, List, Star, ChevronDown, Filter, X } from 'lucide-react';
 
@@ -18,7 +17,11 @@ const PRODUCTS = [
   { id: 12, name: 'Neon LED Signs', category: 'Signs', price: 180.00, rating: 5, size: "Custom", image: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&q=80&w=600' },
 ];
 
-const CategoryGrid: React.FC = () => {
+interface CategoryGridProps {
+  onSelectProduct?: (product: any) => void;
+}
+
+const CategoryGrid: React.FC<CategoryGridProps> = ({ onSelectProduct }) => {
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [selectedCategory, setSelectedCategory] = useState<string>('All Categories');
   const [priceRange, setPriceRange] = useState<string>('All Prices');
@@ -179,9 +182,10 @@ const CategoryGrid: React.FC = () => {
             {/* Products Grid - UPDATED to 5 Columns */}
             <div className={`grid gap-4 xl:gap-6 ${viewMode === 'grid' ? 'grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5' : 'grid-cols-1'}`}>
               {filteredProducts.map(product => (
-                <div 
-                  key={product.id} 
-                  className={`group bg-white rounded-[1.5rem] p-4 border border-black/5 hover:border-black/10 hover:shadow-[0_20px_40px_rgba(0,0,0,0.05)] transition-all duration-300 flex ${viewMode === 'list' ? 'flex-row items-center gap-6 h-40' : 'flex-col h-full'}`}
+                <div
+                  key={product.id}
+                  onClick={() => onSelectProduct?.(product)}
+                  className={`group bg-white rounded-[1.5rem] p-4 border border-black/5 hover:border-black/10 hover:shadow-[0_20px_40px_rgba(0,0,0,0.05)] transition-all duration-300 flex cursor-pointer ${viewMode === 'list' ? 'flex-row items-center gap-6 h-40' : 'flex-col h-full'}`}
                 >
                   {/* Image */}
                   <div className={`relative overflow-hidden rounded-xl bg-zinc-50 ${viewMode === 'list' ? 'w-32 h-32 flex-shrink-0' : 'aspect-[4/3] w-full mb-6'}`}>

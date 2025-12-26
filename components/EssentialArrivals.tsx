@@ -157,6 +157,17 @@ const EssentialArrivals: React.FC = () => {
   return (
     <section className="py-24 bg-white border-b border-black/5">
       <div className="max-w-[2200px] mx-auto">
+        {/* Horizontal Scrolling Text */}
+        <div className="mb-16 overflow-hidden py-6 bg-white">
+          <div className="flex animate-scroll whitespace-nowrap">
+            {[...Array(4)].map((_, idx) => (
+              <span key={idx} className="text-xs md:text-sm font-bold uppercase tracking-[0.25em] text-black/15 px-6 flex items-center gap-6 inline-block">
+                Premium Quality • Fast Delivery • Custom Solutions • Expert Support
+              </span>
+            ))}
+          </div>
+        </div>
+
         {/* Added Section Header */}
         <div className="px-6 lg:px-12 xl:px-20 mb-12">
             <h4 className="text-[11px] font-bold uppercase tracking-[0.4em] text-black/40 mb-4">Current Stock</h4>

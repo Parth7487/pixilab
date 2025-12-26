@@ -132,7 +132,18 @@ const App: React.FC = () => {
           /* CATALOG PAGE VIEW */
           <div className="pt-20 min-h-screen bg-zinc-50">
              <div className="max-w-[2560px] mx-auto">
-                <CategoryGrid />
+                <CategoryGrid onSelectProduct={(product) => {
+                  setSelectedProduct({
+                    id: product.id.toString(),
+                    name: product.name,
+                    category: product.category,
+                    price: product.price,
+                    image: product.image,
+                    description: `Premium ${product.name} perfect for all your display needs. High quality, fast delivery, and full customization options available.`,
+                    isCustomizable: true
+                  });
+                  setCurrentView('product');
+                }} />
              </div>
              <BrandHeritage />
           </div>

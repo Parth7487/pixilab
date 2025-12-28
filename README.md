@@ -8,6 +8,11 @@ This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/drive/16c818vm_xbpTr7_MKEZp0QcuOyo5eBLA
 
+## Documentation
+
+- **[What You Can Do](WHAT-YOU-CAN-DO.md)** - Complete guide to all features and capabilities
+- **[Product Detail Guide](PRODUCT_DETAIL_GUIDE.md)** - Technical implementation guide for product pages
+
 ## Run Locally
 
 **Prerequisites:**  Node.js
